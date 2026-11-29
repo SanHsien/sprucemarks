@@ -149,3 +149,7 @@ sprucemarks/
 
 本作品依據 [CC0 1.0 Universal](LICENSE)（公眾領域貢獻宣言）釋出，原作者夜模（nightmode）已將其標記並貢獻至公眾領域。
 更多資訊請見 [NOTICE.md](NOTICE.md)。
+
+---
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/SanHsien)
