@@ -7,6 +7,7 @@
     },
     "default_locale": "en",
     "description": "__MSG_extensionDescription__",
+    "homepage_url": "https://github.com/SanHsien/sprucemarks",
     "icons": {
         "16": "images/icon/icon-default-16.png",
         "24": "images/icon/icon-default-24.png",
@@ -18,7 +19,7 @@
     },
     "manifest_version": 3,
     "minimum_chrome_version": "102",
-    "name": "Sprucemarks",
+    "name": "__MSG_extensionName__",
     "options_ui": {
         "open_in_tab": true,
         "page": "page/light/dark/options.html"
@@ -28,5 +29,5 @@
         "storage"
     ],
     "short_name": "Sprucemarks",
-    "version": "2026.8.28.0"
+    "version": "2027.1.1.0"
 }

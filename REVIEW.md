@@ -72,6 +72,15 @@ gh repo set-default --view
 | H-1 | P3 | 找不到 node 時背景邏輯測試改為失敗（`test_node_is_available`）；明確設 `SPRUCEMARKS_ALLOW_NO_NODE=1` 才 skip；CI 有 setup-node 不受影響 | `29ddd3a`，2026-11-20 |
 | H-2 | P3 | 新增 `tools/tests/test_deploy_sync.py`：`source/background.js.jss` include 的每個檔案須逐字出現在 `deploy/background.js`；刻意改動 deploy 一處已實測失敗 | `da92db5`、強化 `ce5d8a7`（deploy 不得有多餘內容；include 支援雙引號、無法解析即失敗），2026-11-20 |
 
+## 上架前審查 findings（2027-01-01）
+
+| ID | 嚴重度 | 做了什麼 | 修復 |
+|---|---|---|---|
+| S-1 | P1 | 套件內仍帶原作者「最終版、2026-11-01 從商店移除」公告，舊版升級者會看到；移除並加測試 | 同本列 commit，2027-01-01 |
+| S-2 | P2 | 子資料夾沒開啟排序時，新增書籤後半秒內又刪除，會把該資料夾按字母重排；改由仍存在的資料夾往上找設定。真瀏覽器重現，測試修前失敗 | 同本列 commit，2027-01-01 |
+| S-3 | P3 | 匯入後排序若拋例外，`import_active` 會卡住而停用自動排序；改用 `finally` 清除。原列路線圖「未能重現」，以模擬讀取失敗重現 | 同本列 commit，2027-01-01 |
+| S-4 | P2 | README、上架文案與隱私政策寫了不存在的「排除目錄」，且沒揭露書籤異動紀錄與移除功能；全部改正 | 同本列 commit，2027-01-01 |
+
 ## 接受、不改契約
 
 | ID | 嚴重度 | 處理 |

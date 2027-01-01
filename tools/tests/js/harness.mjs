@@ -120,7 +120,7 @@ export async function load({ tree, storage = {}, userAgent = 'Mozilla/5.0 Chrome
     let code = fs.readFileSync(path.join(root, 'deploy', 'background.js'), 'utf8')
     // expose top-level consts of the service worker script to the test
     code += '\n;this.__t = { local, shared, bookmark_resort, bookmark_sort, bookmark_compare, start, start_done, listener_port_message,' +
-        ' listener_bookmark_import_began, listener_bookmark_import_ended, tool_bookmark_history_log, bookmark_get_location,' +
+        ' listener_bookmark_import_began, listener_bookmark_import_ended, listener_bookmark_created, tool_bookmark_history_log, bookmark_get_location,' +
         ' tool_empty_folders_remove, tool_duplicate_bookmarks_remove, tool_similar_bookmarks_remove, bookmark_get_hashes, version_less_than,' +
         ' refresh_about, refresh_tools, human_time_since }\n'
     vm.runInContext(code, sandbox, { filename: 'deploy/background.js' })

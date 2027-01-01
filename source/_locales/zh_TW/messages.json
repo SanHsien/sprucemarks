@@ -1,10 +1,10 @@
 {
     "extensionDescription": {
-        "message": "自動依標題、日期或網址排序書籤。",
+        "message": "自動依標題、日期或網址排序書籤，只在本機執行。原作者 Kai Nightmode 已停止維護，本版由 SanHsien 獨立維護。",
         "description": "擴充功能簡介。"
     },
     "extensionName": {
-        "message": "Sprucemarks",
+        "message": "Sprucemarks Fork - 自動書籤排序",
         "description": "擴充功能名稱。"
     }
 }

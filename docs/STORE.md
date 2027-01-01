@@ -1,6 +1,6 @@
 # Chrome Web Store 上架策略與檢核表 (STORE)
 
-更新日期：2026-09-11  
+更新日期：2027-01-01  
 上架專案：Sprucemarks（`SanHsien/sprucemarks`）  
 上游來源：[`nightmode/sprucemarks`](https://github.com/nightmode/sprucemarks)（CC0 1.0 Universal）  
 
@@ -40,6 +40,8 @@
 - [x] **無遠端代碼 (No Remote Code)**：全量 JavaScript 本地打包，不使用 `eval` 或動態外部腳本載入。
 - [x] **獨立靜態隱私權政策**：已具備公開靜態 HTML 網址，非 GitHub blob / raw 頁面。
 - [x] **總覽透明聲明**：文案已清楚說明 Fork 自上游開源專案與 CC0 授權。
-- [x] **資產完整性**：128×128 圖示（`deploy/images/icon/icon-default-128.png`）與多尺寸圖示就緒。
+- [x] **資產完整性**：128×128 圖示、5 張 1280×800 截圖與 440×280 宣傳圖（`docs/store/`）就緒。
 - [x] **發行包測試通過**：ZIP 根目錄直接包含 `manifest.json`，通過 `tools/test_product.ps1` 驗收。
+- [x] **內容與實際功能一致**：2027-01-01 移除原作者的停止發行公告，改正文案與隱私政策中不存在的「排除目錄」，補上書籤異動紀錄與移除功能的揭露。
+- [x] **名稱不與原版混淆**：原版在 Chrome Web Store 的頁面 2027-01-01 查詢時已無內容，本版仍以「Sprucemarks Fork」為名。
 - [ ] **人工操作步驟**：由開發者登入 [Chrome Developer Dashboard](https://chrome.google.com/webstore/devconsole) 上傳 ZIP 並提交審查。

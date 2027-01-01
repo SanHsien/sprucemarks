@@ -21,7 +21,8 @@ Sprucemarks 是一款輕量、高效的瀏覽器擴充功能（WebExtension Mani
 
 - **全自動背景排序**：新增、移動或匯入書籤時，後台 Service Worker 自動依指定規則重新排序。
 - **多維度排序規則**：支援依「標題（Title）」、「新增日期（Date Added）」或「網址（URL）」排序，並可自訂遞增（A-Z / 舊到新）或遞減（Z-A / 新到舊）。
-- **目錄層級控制**：可針對特定書籤資料夾設定不同排序規則，亦可設定排除目錄。
+- **分區設定**：書籤列、其他書籤與它們的子資料夾可各自選擇排序方式；沒開啟的部分不會動。
+- **清理工具**：找出重複書籤、相似書籤與空資料夾，勾選後才會移除；也能查看最近幾天的書籤異動。
 - **完整深淺主題**：支援深色（Dark）、淺色（Light）模式，並提供多種重點配色（Green、Dark、Light）。
 - **隱私與安全**：零外部伺服器連線，純本機使用 Chrome / WebExtension Bookmarks API 與 Storage API，採 CC0 公眾領域授權。
 
@@ -58,7 +59,7 @@ Sprucemarks 是一款輕量、高效的瀏覽器擴充功能（WebExtension Mani
 1. 開啟 Firefox，網址列輸入 `about:debugging`。
 2. 點擊左側「**此 Firefox**」（This Firefox）。
 3. 點擊「**載入暫時性附加元件...**」（Load Temporary Add-on...）。
-4. 選取本專案 `deploy` 目錄下的 `manifest.json` 檔案即可載入。
+4. 選取本專案 `deploy` 目錄下的 `manifest.json` 檔案。Firefox 若不接受，先依 [`README.en.md`](README.en.md) 的說明改寫 `background` 欄位；本維護線沒有在 Firefox 實測。
 
 ---
 

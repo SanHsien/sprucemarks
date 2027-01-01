@@ -67,6 +67,22 @@
 
             <div class="box">
                 <div class="box-inner">
+                    <h3>January 1, 2027</h3>
+
+                    <p>
+                        Sprucemarks is now an independent fork maintained by <a href="https://github.com/SanHsien/sprucemarks" rel="noopener noreferrer" target="_blank">SanHsien</a>. The original author, Kai Nightmode, placed it in the public domain and does not maintain or endorse this fork.
+                    </p>
+
+                    <p>
+                        Fixed bookmarks that stayed unsorted in some large folders, bookmark events that were missed after the browser put the extension to sleep, sorting that could get stuck, and folders that were sorted even though their sort option was off.
+                    </p>
+
+                    <p>
+                        Removed the notice about the original version leaving the extension stores.
+                    </p>
+                </div><!-- box-inner -->
+
+                <div class="box-inner">
                     <h3>August 28, 2026</h3>
 
                     <p>

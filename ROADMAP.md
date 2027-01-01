@@ -14,8 +14,7 @@
 ## 中期：等條件成立再做
 | 項目 | 觸發條件 | 驗收方式 | 建議執行者 | 證據 |
 | --- | --- | --- | --- | --- |
-| 上架 Chrome Web Store 或 Edge Add-ons | 維護者決定公開發佈（帳戶登入與送審由維護者本人操作） | 商店審查通過並上架；發布 GitHub Release；`docs/STORE_LISTING.md` 狀態行在同一 commit 更新 | 維護者 | `docs/STORE.md`、`docs/STORE_LISTING.md:4`（準備上架中）；2026-10-29 `gh` 查詢：無 release |
-| 補強書籤匯入例外處理（`import_active` 狀態守護） | 成功重現匯入拋例外導致 `import_active` 卡在 true 的具體情境 | 新增修前會失敗的測試案例；修復後 `tools/tests/test_background_logic.py` 通過；`source/js/-background.js` 與 `deploy/background.js` 同步 | Claude Sonnet | 深掃報告（2026-10-26）「刻意不修」第一條（未能重現）；`listener_bookmark_import_ended`（`source/js/-background.js:1425`） |
+| 上架 Chrome Web Store 或 Edge Add-ons | 維護者 2027-01-01 決定上架，材料與 Release `v2027.1.1.0` 已備妥；等維護者登入並送審 | 商店審查通過並上架；`docs/STORE_LISTING.md` 狀態行在同一 commit 更新 | 維護者 | `docs/STORE.md`、`docs/STORE_LISTING.md` |
 
 ## 刻意不做
 | 不做什麼 | 理由 | 什麼情況下重新考慮 |

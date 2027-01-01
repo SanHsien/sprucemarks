@@ -1,10 +1,10 @@
 {
     "extensionDescription": {
-        "message": "Automatically sort bookmarks by title, date, or URL.",
+        "message": "Automatically sort bookmarks by title, date, or URL. Independent fork of Sprucemarks by Kai Nightmode. Runs on your device.",
         "description": "Summary of what this extension does."
     },
     "extensionName": {
-        "message": "Sprucemarks",
+        "message": "Sprucemarks Fork - Bookmark Sorter",
         "description": "The name of this extension."
     }
 }

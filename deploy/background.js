@@ -992,8 +992,7 @@ const local = {
         'show_message': { // properties which can be set true by install_or_upgrade()
             'chrome_extensions_toolbar': false,
             'edge_extensions_toolbar': false,
-            'firefox_extensions_toolbar': false,
-            'upgrade_complete': false
+            'firefox_extensions_toolbar': false
         }
     },
     'status': {
@@ -1349,7 +1348,13 @@ const bookmark_get_ancestor_then_sort = local.function.bookmark_get_ancestor_the
 
     if (typeof bookmark === 'undefined') {
         // oops, the bookmark we wanted to sort has been deleted before we could get to it
-        await bookmark_sort(relay_id, parent_id, recurse, id)
+        if (id !== parent_id && typeof await bookmark_get(parent_id) !== 'undefined') {
+            // the folder is still there, so find the eldest ancestor from it. without the real ancestor, folders the user chose not to sort would be sorted
+            await bookmark_get_ancestor_then_sort(parent_id, parent_id, parent_id, recurse)
+        } else {
+            // the folder is gone too so there is nothing left to sort
+            local.queue.parent_folders = local.queue.parent_folders.filter(item => item !== parent_id)
+        } // if
     } else {
         const bookmark_parent_id = bookmark.parentId
 
@@ -2085,21 +2090,6 @@ const install_or_upgrade = local.function.install_or_upgrade = async function in
         } else {
             // upgrade
             log('install_or_upgrade -> upgrade')
-
-            let check_version = ''
-            const message_upgrade = 'install_or_upgrade -> upgrade for version less than '
-
-            check_version = '2026.8.28.0'
-            if (version_less_than(version_in_storage, check_version)) {
-                // version_storage is less than check_version
-                log(message_upgrade + check_version)
-
-                // show a one-time message
-                local.setting.show_message.upgrade_complete = true
-
-                // show extension page
-                local.setting.show_extension = true
-            } // if
         } // upgrade
 
         if (local.setting.show_extension === true) {
@@ -2275,9 +2265,16 @@ const listener_bookmark_import_ended = local.function.listener_bookmark_import_e
 
     log('listener_bookmark_import_ended -> import ended')
 
-    await bookmark_resort()
+    try {
+        await start_done()
 
-    local.status.import_active = false
+        await bookmark_resort()
+    } catch (error) {
+        log('listener_bookmark_import_ended -> error ->', error)
+    } finally {
+        // always clear this, otherwise automatic sorting would stay off until the service worker restarts
+        local.status.import_active = false
+    } // try
 
     await refresh_about()
     await refresh_tools()

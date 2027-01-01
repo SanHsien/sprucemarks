@@ -20,7 +20,7 @@ foreach ($relPath in $manifestPaths) {
     if ($json.manifest_version -ne 3) {
         throw "$relPath must declare manifest_version 3"
     }
-    if ($json.name -ne "Sprucemarks") {
+    if ($json.name -ne "__MSG_extensionName__") {
         throw "$relPath name mismatch: $($json.name)"
     }
     if (-not $json.version) {
