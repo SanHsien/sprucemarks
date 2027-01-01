@@ -1,7 +1,7 @@
 # Chrome Web Store 上架手冊 (STORE_LISTING)
 
 更新日期：2027-01-01  
-狀態：**等維護者送審**（套件版本：v2027.1.1.0）  
+狀態：**2027-01-01 已送審，待審查**（套件版本：v2027.1.1.0；發布者：HandyTools Lab；商品 ID：`nibaipgmabmbodnflcgenikepgampmno`；通過後自動發布）  
 開源溯源：本專案是 [`nightmode/sprucemarks`](https://github.com/nightmode/sprucemarks)（原作者 Kai Nightmode，CC0 1.0，repo 已不存在，見 [`NOTICE.md`](../NOTICE.md)）的獨立維護 Fork。
 
 登入 Google 帳號、付註冊費、同意條款、按「提交審查」只能由維護者本人操作，其餘材料都在這裡。

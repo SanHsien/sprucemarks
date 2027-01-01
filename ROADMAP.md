@@ -14,7 +14,7 @@
 ## 中期：等條件成立再做
 | 項目 | 觸發條件 | 驗收方式 | 建議執行者 | 證據 |
 | --- | --- | --- | --- | --- |
-| 上架 Chrome Web Store 或 Edge Add-ons | 維護者 2027-01-01 決定上架，材料與 Release `v2027.1.1.0` 已備妥；等維護者登入並送審 | 商店審查通過並上架；`docs/STORE_LISTING.md` 狀態行在同一 commit 更新 | 維護者 | `docs/STORE.md`、`docs/STORE_LISTING.md` |
+| 上架 Chrome Web Store 或 Edge Add-ons | 維護者 2027-01-01 決定上架，`v2027.1.1.0` 已送審，等 Google 審查結果 | 商店審查通過並上架；`docs/STORE_LISTING.md` 狀態行在同一 commit 更新 | 維護者 | `docs/STORE.md`、`docs/STORE_LISTING.md` |
 
 ## 刻意不做
 | 不做什麼 | 理由 | 什麼情況下重新考慮 |
